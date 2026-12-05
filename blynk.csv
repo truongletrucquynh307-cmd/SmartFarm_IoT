@@ -1,0 +1,11 @@
+Name,Pin,Data type,Semantics,Min,Max,Default,Units,Automations
+Soil Moisture,V0,Integer,,0,100,0,%,None
+Irrigation State,V1,Integer,,0,1,0,'--,None
+Control Mode,V2,Integer,,0,1,0,'--,None
+Manual Irrigation,V3,Integer,,0,1,0,'--,None
+Auto Return,V4,Integer,,0,1,1,'--,None
+Manual Timeout,V5,Integer,,1,60,15,min,None
+Soil State,V6,String,,,,,'--,None
+Device Status,V7,String,,,,,'--,None
+Emergency Stop,V8,Integer,,0,1,0,'--,None
+Emergency Reset,V9,Integer,,0,1,0,'--,None
